@@ -1,8 +1,35 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"bs-social-blog-mainlinks-label": "بلاگ"
+	"bs-socialblog-desc": "BlueSpiceSocial کیتے بلاگ ہستی",
+	"bs-socialblog-type": "بلاگ",
+	"blog": "بلاگ",
+	"bs-socialblog-entityblog-header-create": "نواں بلاگ بݨاؤ...",
+	"bs-socialblog-var-blogtitle": "عنوان",
+	"bs-socialblog-entityblog-content-more-btn-more": "ودھ",
+	"bs-socialblog-entityblog-content-more-btn-less": "گھٹ",
+	"bs-socialblog-toc-useblogteaser": "ٹائم لائن وچ بلاگ اندراجاں کیتے جھلک متن ورتو",
+	"bs-socialblog-special-blog-heading": "بلاگ",
+	"bs-socialblog-special-blog-heading-entry": "Blog/$1",
+	"bs-socialblog-toc-useblogteaser-help": "بلاگ فارم وچ، ورتن آلا گیئر پہیے دے نشان تے کلک کر تے جھلک متن لکھ سڳدن۔ جے چالو ہووے، ایہ جھلک متن صفحے Special:Timeline تے بلاگ اندراج دے پہلے حصے دی جاہ ݙکھایا ویندے۔",
+	"action-social-blog": "بلاگ بݨاؤ تے سودھو",
+	"action-social-blog-comment": "بلاگاں تے تبصرہ کرو",
+	"right-social-blog": "بلاگ بݨاوو تے ترمیم کرو",
+	"right-social-blog-comment": "بلاگاں تے تبصرہ کرو",
+	"bs-socialblog-config-mainlinks-blog-label": "داخلی نقطہ \"Blog\" ݙیکھو",
+	"bs-socialblog-config-mainlinks-blog-help": "کھٻے نیویگیشن وچ داخلی نقطہ \"Blog\" لنک ݙیکھو",
+	"bs-socialblog-type-groupblog": "گروپ بلاگ",
+	"bs-socialblog-groupblog-permission-error": "ورتن آلے کوں ایہ کارروائی کرݨ دی اجازت کائنی",
+	"bs-social-blog-mainlinks-label": "بلاگ",
+	"bs-social-event-blog-create-desc": "نواں بلاگ پوسٹ بݨایا ڳئے",
+	"bs-social-event-blog-edit-desc": "بلاگ پوسٹ سودھیا ڳئے",
+	"bs-social-event-blog-delete-desc": "بلاگ پوسٹ مٹایا ڳئے",
+	"bs-social-event-blog-create": "{{GENDER:$1|بݨایا}} نواں بلاگ پوسٹ \"$2\"",
+	"bs-social-event-blog-edit": "{{GENDER:$1|سودھیا}} بلاگ پوسٹ \"$2\"",
+	"bs-social-event-blog-delete": "{{GENDER:$1|مٹایا}} بلاگ پوسٹ \"$2\"",
+	"bs-social-notification-blog-primary-link-label": "بلاگ ݙیکھو"
 }
